@@ -1,0 +1,9 @@
+name: Daily captures
+icon: sparkles
+color: "#f59e0b"
+sort: "property:date:desc"
+filters:
+  all:
+    - field: type
+      op: equals
+      value: Capture
